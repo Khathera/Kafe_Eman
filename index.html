@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kafe Eman — Alor Setar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kafe.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">Kafe <span>Eman</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#atmosphere">Vibes</a></li>
+    <li><a href="#contact">Find Us</a></li>
+  </ul>
+  <a href="https://wa.link/f8gn6g" target="_blank" class="nav-cta">WhatsApp Us</a>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-orb orb1"></div>
+  <div class="hero-orb orb2"></div>
+  <div class="hero-content">
+    <div class="hero-sub">Kafe Eman</div>
+    <h1 class="hero-title">
+      Your Favourite<br>
+      <em>Cosy Café</em>
+    </h1>
+    <p class="hero-desc">A beautifully crafted café experience in the heart of Alor Setar. Great coffee, warm ambiance, and a welcoming space to relax, catch up, or unwind.</p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn-primary">Explore Menu</a>
+      <a href="#contact" class="btn-outline">Find Us</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <div class="section-label">Our Story</div>
+      <h2 class="section-title">More Than<br><em>Just Coffee</em></h2>
+      <p>Kafe Eman is Alor Setar's go-to spot for a calm, cosy café experience. Nestled on Jalan Tun Razak, just a short walk from Albukhary International University, we're the perfect place to catch a break between classes, meet friends, or simply enjoy a quality drink in a beautiful space.</p>
+      <p>From rich espresso creations to velvety chocolates and freshly baked pastries, every item on our menu is crafted with care. Our aesthetic décor and relaxed atmosphere make Kafe Eman a favourite among students, locals, and café lovers alike.</p>
+      <div class="about-features">
+        <div class="feature-pill">
+          <div class="feature-icon">☕</div>
+          <div>
+            <h4>Artisan Drinks</h4>
+            <p>Coffee, choc, tea & more</p>
+          </div>
+        </div>
+        <div class="feature-pill">
+          <div class="feature-icon">🍰</div>
+          <div>
+            <h4>Pastries & Desserts</h4>
+            <p>Freshly baked daily</p>
+          </div>
+        </div>
+        <div class="feature-pill">
+          <div class="feature-icon">📸</div>
+          <div>
+            <h4>Aesthetic Ambiance</h4>
+            <p>Insta-worthy interiors</p>
+          </div>
+        </div>
+        <div class="feature-pill">
+          <div class="feature-icon">🕌</div>
+          <div>
+            <h4>Muslim-Owned</h4>
+            <p>Fully halal & welcoming</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="about-visual reveal">
+      <div class="about-card">
+        <div class="about-card-bg"></div>
+        <div class="about-card-content">
+          <div class="cafe-logo-big">Kafe<br><em>Eman</em></div>
+          <div class="cafe-tag">Coffee · Chocolate · Tea · Pastry · Dessert</div>
+        </div>
+      </div>
+      <div class="about-stat-row">
+        <div class="stat-bubble">
+          <div class="num">3.30<span style="font-size:0.9rem">pm</span></div>
+          <div class="lbl">Opens Daily</div>
+        </div>
+        <div class="stat-bubble">
+          <div class="num">11<span style="font-size:0.9rem">pm</span></div>
+          <div class="lbl">Closes At</div>
+        </div>
+        <div class="stat-bubble">
+          <div class="num">AIU</div>
+          <div class="lbl">Nearby</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="menu-header reveal">
+    <div class="section-label">What We Serve</div>
+    <h2 class="section-title">Our <em>Menu</em></h2>
+    <p style="color:var(--text-mid);margin-top:0.8rem;line-height:1.8;font-size:0.95rem">From rich espresso blends to velvety chocolates and freshly baked treats, something for every mood and every moment.</p>
+  </div>
+  <div class="menu-tabs">
+    <button class="tab-btn active" onclick="filterMenu('all', this)">All</button>
+    <button class="tab-btn" onclick="filterMenu('coffee', this)">Coffee</button>
+    <button class="tab-btn" onclick="filterMenu('chocolate', this)">Chocolate</button>
+    <button class="tab-btn" onclick="filterMenu('tea', this)">Tea</button>
+    <button class="tab-btn" onclick="filterMenu('pastry', this)">Pastry</button>
+    <button class="tab-btn" onclick="filterMenu('dessert', this)">Dessert</button>
+  </div>
+  <div class="menu-grid" id="menuGrid">
+    <!-- Coffee -->
+    <div class="menu-card" data-cat="coffee">
+      <div class="menu-emoji">☕</div>
+      <div class="menu-card-cat">Coffee</div>
+      <div class="menu-card-name">Eman Signature Latte</div>
+      <div class="menu-card-desc">Our house blend espresso poured over velvety steamed milk, smooth, bold, and made to remember.</div>
+      <div class="menu-card-price">From RM 10</div>
+    </div>
+    <div class="menu-card" data-cat="coffee">
+      <div class="menu-emoji">🧊</div>
+      <div class="menu-card-cat">Coffee</div>
+      <div class="menu-card-name">Iced Caramel Macchiato</div>
+      <div class="menu-card-desc">Cold espresso layered with caramel drizzle and fresh milk over ice, a crowd favourite every evening.</div>
+      <div class="menu-card-price">From RM 12</div>
+    </div>
+    <div class="menu-card" data-cat="coffee">
+      <div class="menu-emoji">🌿</div>
+      <div class="menu-card-cat">Coffee</div>
+      <div class="menu-card-name">Matcha Latte</div>
+      <div class="menu-card-desc">Premium ceremonial matcha blended with creamy milk, earthy, vibrant, and beautifully green.</div>
+      <div class="menu-card-price">From RM 12</div>
+    </div>
+    <div class="menu-card" data-cat="coffee">
+      <div class="menu-emoji">🖤</div>
+      <div class="menu-card-cat">Coffee</div>
+      <div class="menu-card-name">Black Americano</div>
+      <div class="menu-card-desc">A clean, bold shot of espresso diluted to perfection. Simple, strong, satisfying.</div>
+      <div class="menu-card-price">From RM 8</div>
+    </div>
+    <!-- Chocolate -->
+    <div class="menu-card" data-cat="chocolate">
+      <div class="menu-emoji">🍫</div>
+      <div class="menu-card-cat">Chocolate</div>
+      <div class="menu-card-name">Dark Hot Chocolate</div>
+      <div class="menu-card-desc">Rich, indulgent dark Belgian chocolate warmed with milk. Perfect for a cosy evening at Kafe Eman.</div>
+      <div class="menu-card-price">From RM 11</div>
+    </div>
+    <div class="menu-card" data-cat="chocolate">
+      <div class="menu-emoji">🥛</div>
+      <div class="menu-card-cat">Chocolate</div>
+      <div class="menu-card-name">Hazelnut Choco Blend</div>
+      <div class="menu-card-desc">Creamy hazelnut meets smooth chocolate, served iced and absolutely irresistible.</div>
+      <div class="menu-card-price">From RM 13</div>
+    </div>
+    <!-- Tea -->
+    <div class="menu-card" data-cat="tea">
+      <div class="menu-emoji">🍵</div>
+      <div class="menu-card-cat">Tea</div>
+      <div class="menu-card-name">Earl Grey Milk Tea</div>
+      <div class="menu-card-desc">Fragrant bergamot-infused Earl Grey brewed strong and softened with fresh milk. Timeless and calming.</div>
+      <div class="menu-card-price">From RM 9</div>
+    </div>
+    <div class="menu-card" data-cat="tea">
+      <div class="menu-emoji">🌸</div>
+      <div class="menu-card-cat">Tea</div>
+      <div class="menu-card-name">Rose Teh Tarik</div>
+      <div class="menu-card-desc">A local classic elevated with a hint of rose, frothy, sweet, and pulled to silky perfection.</div>
+      <div class="menu-card-price">From RM 8</div>
+    </div>
+    <!-- Pastry -->
+    <div class="menu-card" data-cat="pastry">
+      <div class="menu-emoji">🥐</div>
+      <div class="menu-card-cat">Pastry</div>
+      <div class="menu-card-name">Butter Croissant</div>
+      <div class="menu-card-desc">Flaky, buttery layers baked to golden perfection. Best paired with your morning or evening coffee.</div>
+      <div class="menu-card-price">From RM 6</div>
+    </div>
+    <div class="menu-card" data-cat="pastry">
+      <div class="menu-emoji">🧇</div>
+      <div class="menu-card-cat">Pastry</div>
+      <div class="menu-card-name">Belgian Waffle</div>
+      <div class="menu-card-desc">Thick, crispy waffles served warm with your choice of toppings, a satisfying treat at any hour.</div>
+      <div class="menu-card-price">From RM 10</div>
+    </div>
+    <!-- Dessert -->
+    <div class="menu-card" data-cat="dessert">
+      <div class="menu-emoji">🍰</div>
+      <div class="menu-card-cat">Dessert</div>
+      <div class="menu-card-name">Cake of the Day</div>
+      <div class="menu-card-desc">Freshly baked cakes and tarts that rotate daily,  check our Instagram for today's flavour.</div>
+      <div class="menu-card-price">From RM 10</div>
+    </div>
+    <div class="menu-card" data-cat="dessert">
+      <div class="menu-emoji">🍮</div>
+      <div class="menu-card-cat">Dessert</div>
+      <div class="menu-card-name">Burnt Cheesecake</div>
+      <div class="menu-card-desc">The beloved Basque-style burnt cheesecake,  creamy core, caramelised top, and utterly addictive.</div>
+      <div class="menu-card-price">From RM 12</div>
+    </div>
+  </div>
+  <p class="menu-note reveal" style="margin-top:2.5rem">
+    Full menu available on <a href="https://www.instagram.com/kafe.eman" target="_blank">@kafe.eman</a> and via our <a href="https://linktr.ee/kafeeman" target="_blank">Linktree</a>. Prices may vary.
+  </p>
+</section>
+
+<!-- ATMOSPHERE / VIBES -->
+<section id="atmosphere">
+  <div class="atm-bg"></div>
+  <div class="atm-content">
+    <div class="atm-header reveal">
+      <div class="section-label">The Kafe Eman Experience</div>
+      <h2 class="section-title">Good Vibes,<br><em>Every Evening</em></h2>
+      <p>We've built a space that feels like a break from everything, cosy corners, warm lighting, and quality drinks that make every visit worth it.</p>
+    </div>
+    <div class="atm-grid reveal">
+      <div class="atm-card">
+        <div class="icon">✨</div>
+        <h3>Aesthetic Interiors</h3>
+        <p>Thoughtfully designed with mirrors, warm lighting, and curated décor that make every corner Instagram-worthy.</p>
+      </div>
+      <div class="atm-card">
+        <div class="icon">🛋️</div>
+        <h3>Cosy Seating</h3>
+        <p>Plenty of comfortable spots, whether you're studying solo, meeting friends, or just enjoying a slow evening.</p>
+      </div>
+      <div class="atm-card">
+        <div class="icon">📍</div>
+        <h3>Great Location</h3>
+        <p>Conveniently located on Jalan Tun Razak, Alor Setar, easy to find, easy to park, and always worth the visit.</p>
+      </div>
+    </div>
+    <div class="atm-hours reveal">
+      <div class="atm-hours-left">
+        <div class="open-now-badge" id="openBadge">Open Now</div>
+        <h3>Come visit us today</h3>
+        <p>Open daily, no reservation needed. Just walk in and relax.</p>
+      </div>
+      <div class="atm-hours-right">
+        <div class="hour-stat">
+          <div class="time">3:30</div>
+          <div class="label">Opens at</div>
+        </div>
+        <div class="hour-divider"></div>
+        <div class="hour-stat">
+          <div class="time">PM</div>
+          <div class="label">Afternoon</div>
+        </div>
+        <div class="hour-divider"></div>
+        <div class="hour-stat">
+          <div class="time">11</div>
+          <div class="label">Closes at</div>
+        </div>
+        <div class="hour-divider"></div>
+        <div class="hour-stat">
+          <div class="time">PM</div>
+          <div class="label">Nightly</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="reveal">
+    <div class="section-label">Find Us</div>
+    <h2 class="section-title">Visit <em>Kafe Eman</em></h2>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info-block reveal">
+      <h3>We'd love to see you.</h3>
+      <div class="contact-item">
+        <div class="contact-item-icon">📍</div>
+        <div class="contact-item-text">
+          <h4>Address</h4>
+          <p>22-A Bawah, Jalan Tun Razak<br>Alor Setar, Kedah</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">📞</div>
+        <div class="contact-item-text">
+          <h4>Phone / WhatsApp</h4>
+          <p><a href="tel:+60192827373">+60 19-282 7373</a></p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">🕐</div>
+        <div class="contact-item-text">
+          <h4>Opening Hours</h4>
+          <p>Daily · 3:30 PM – 11:00 PM</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">🎓</div>
+        <div class="contact-item-text">
+          <h4>Near</h4>
+          <p>Albukhary International University (AIU)<br>Alor Setar, Kedah</p>
+        </div>
+      </div>
+      <div class="social-row">
+        <a href="https://www.instagram.com/kafe.eman" target="_blank" class="social-btn">📸 Instagram</a>
+        <a href="https://www.tiktok.com/@kafe.eman" target="_blank" class="social-btn">🎵 TikTok</a>
+        <a href="https://www.facebook.com/profile.php?id=61552566650565" target="_blank" class="social-btn">👍 Facebook</a>
+        <a href="https://wa.link/f8gn6g" target="_blank" class="social-btn">💬 WhatsApp</a>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="map-card">
+        <div class="map-grid-pattern"></div>
+        <div class="map-placeholder">
+          <h4>📍 Kafe Eman</h4>
+          <p>22-A Bawah, Jalan Tun Razak<br>Alor Setar, Kedah<br><br>Near Albukhary International University<br>Easy parking available</p>
+          <a href="https://www.google.com/search?q=kafe+eman+x+barber+alor+setar" target="_blank" class="map-link">Open in Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Kafe Eman <span>22-A Bawah, Jln Tun Razak, Alor Setar, Kedah</span></div>
+    </div>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#atmosphere">Vibes</a>
+      <a href="#contact">Contact</a>
+      <a href="https://www.instagram.com/kafe.eman" target="_blank">Instagram</a>
+    </div>
+    <div>
+      <div class="halal-badge">Muslim-Owned · Halal</div>
+      <div class="footer-copy" style="margin-top:0.8rem">© 2025 Kafe Eman Global (LA0063603-K)</div>
+    </div>
+  </div>
+</footer>
+
+<script src="kafe.js"></script>
+</body>
+</html>
